@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DNT Scaffolding Ltd – Scaffolding in London</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1d36;--deep:#07142a;--blue:#1d9bf0;--steel:#aeb9c6;--board:#c89b5c;--paper:#f2f5f8;--ink:#0b1d36;--hi:#ffc61a;
+--f1:'Barlow Condensed','Arial Narrow',Impact,sans-serif;--f2:'Barlow',system-ui,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--navy);color:#fff;font:400 17px/1.55 var(--f2)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);z-index:5;background:linear-gradient(180deg,rgba(7,20,42,.55),rgba(7,20,42,0))}
+header.solid{background:rgba(7,20,42,.94)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 30px/1 var(--f1);letter-spacing:.02em;text-decoration:none;color:#fff}
+.logo b{color:var(--blue)}
+.logo small{font:600 13px var(--f1);letter-spacing:.2em;color:var(--steel);margin-left:8px}
+nav a{margin-left:22px;text-decoration:none;color:var(--steel);font-weight:500}
+nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--hi);color:var(--deep);font:800 20px var(--f1);letter-spacing:.03em;padding:13px 26px;text-decoration:none;border-radius:3px}
+.btn.alt{background:transparent;color:#fff;border:2px solid var(--steel)}
+.hero{background:#07142a url("poster.jpg") 50% 40%/cover no-repeat;overflow:hidden;position:relative;display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr;gap:30px;align-items:center;padding-top:96px;padding-bottom:30px}
+h1{font:800 clamp(54px,8.4vw,104px)/.92 var(--f1);margin:0 0 20px;letter-spacing:-.005em}
+h1 span{display:block;color:var(--blue)}
+.hero p{max-width:30em;color:var(--steel);font-size:19px;margin:0 0 28px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.bgvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,20,42,.92) 0,rgba(7,20,42,.78) 38%,rgba(7,20,42,.12) 75%)}
+.hero .wrap>div{max-width:620px}
+@media(max-width:860px){.hero::before{background:linear-gradient(180deg,rgba(7,20,42,.8),rgba(7,20,42,.35))}}
+
+.hero .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:600px}
+.hero .row .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 16px;text-align:center;white-space:nowrap;border-width:2px;border-style:solid}
+.hero .row .btn:not(.alt){border-color:var(--hi)}
+@media(max-width:560px){.hero .row{grid-template-columns:1fr}}
+.calltab{display:none}
+@media(max-width:860px){.calltab{display:flex;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:6;align-items:center;justify-content:center;gap:8px;background:var(--hi);color:var(--deep);font:800 21px var(--f1);letter-spacing:.03em;text-decoration:none;padding:9px 22px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.4);white-space:nowrap}.calltab svg{width:20px;height:20px}.hero .row .hc{display:none}body{padding-bottom:70px}}
+.btn.wa{display:inline-flex;align-items:center;gap:10px}
+.pz{position:absolute;right:14px;top:14px;z-index:3;background:rgba(7,20,42,.72);color:#fff;border:1px solid var(--steel);border-radius:3px;padding:6px 14px;font:600 16px var(--f1);letter-spacing:.04em;cursor:pointer}
+.cta{margin-top:48px;background:var(--navy);color:#fff;padding:30px;border-radius:4px;display:flex;flex-wrap:wrap;gap:20px 30px;align-items:center;justify-content:space-between}
+.cta p{margin:0;font:800 clamp(26px,3.6vw,38px)/1.1 var(--f1);max-width:19em}
+.strip{position:relative;z-index:2;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.65)}
+.hero>.wrap{flex:1;width:100%}
+.hero .strip{width:100%}
+.hero .strip .wrap{min-height:0;align-items:flex-start}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 34px;padding-top:16px;padding-bottom:16px;font:800 22px var(--f1);letter-spacing:.02em}
+section{padding:84px 0}
+h2{font:800 clamp(40px,5.5vw,64px)/1 var(--f1);margin:0 0 14px}
+.lead{color:var(--steel);max-width:34em;margin:0 0 40px}
+.svc{border-top:1px solid #29405f}
+.svc div{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:10px 40px;padding:26px 0 26px 18px;border-bottom:1px solid #29405f;border-left:5px solid transparent}
+.svc div:hover{border-left-color:var(--hi);background:rgba(255,255,255,.04);padding-left:26px}
+.svc h3{font:800 34px/1.05 var(--f1);margin:0}
+.svc p{margin:0;color:var(--steel)}
+.light{background:var(--paper);color:var(--ink)}
+.light .lead{color:#44566d}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 44px}
+.why h3{font:800 28px var(--f1);margin:0 0 6px;border-top:5px solid var(--blue);padding-top:14px}
+.why p{margin:0;color:#44566d}
+.contact{background:var(--deep)}
+.big{display:block;font:800 clamp(40px,8vw,92px)/1 var(--f1);text-decoration:none;margin:0 0 6px;word-break:break-word}
+.big:hover{color:var(--hi)}
+.mail{font:600 clamp(22px,3.4vw,34px) var(--f1);color:var(--blue);text-decoration:none;word-break:break-all}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:3px}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
+.find{margin-top:56px;padding-top:28px;border-top:1px solid #29405f}
+.find h3{font:800 32px/1 var(--f1);margin:0 0 8px}
+.find p{margin:0 0 10px;color:var(--steel);font-size:19px}
+.find a{color:var(--blue);font-weight:500}
+.rev{background:var(--navy);padding:70px 0 60px;overflow:hidden}
+.tabs{margin:6px 0 28px}
+.tab{background:transparent;border:2px solid var(--steel);color:#fff;font:800 20px var(--f1);letter-spacing:.03em;padding:8px 22px;margin:0 10px 8px 0;border-radius:3px;cursor:pointer}
+.tab.on{background:var(--hi);border-color:var(--hi);color:var(--deep)}
+.track{display:flex;gap:16px;overflow-x:auto;padding:4px 22px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.rc{flex:0 0 min(84vw,350px);background:#122a4d;border-top:4px solid var(--hi);border-radius:4px;padding:22px}
+.rc .st{color:var(--hi);font-size:22px;letter-spacing:3px;margin-bottom:10px}
+.rc p{margin:0 0 16px;color:#dbe5ef;font-size:16px;line-height:1.55}
+.rc .nm{font:800 24px/1 var(--f1)}
+.rc .pl{color:var(--steel);font-size:15px;margin-top:4px}
+.gbar{display:flex;align-items:center;gap:14px;margin:4px 0 28px}
+.gbar svg{width:44px;height:44px;background:#fff;border-radius:50%;padding:8px;flex:none}
+.gbar strong{font:800 28px/1 var(--f1);display:block}
+.gst{color:#fbbc04;font-size:20px;letter-spacing:3px}
+.rc{background:#fff;color:#202124;border-top:0;border-radius:10px}
+.rc .rh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.rc .rh>div{flex:1;min-width:0}
+.rc .av{width:42px;height:42px;border-radius:50%;color:#fff;font:800 22px/42px var(--f1);text-align:center;flex:none}
+.rc .gi{width:22px;height:22px;flex:none}
+.rc .nm{color:#202124;font-size:22px}
+.rc .pl{color:#5f6368;margin-top:2px}
+.rc .st{color:#fbbc04;font-size:20px;margin-bottom:8px}
+.rc p{color:#3c4043;margin:0}
+.track{max-width:1164px;margin:0 auto;scroll-snap-type:x mandatory}
+.rc{scroll-snap-align:start;flex:0 0 calc((100% - 32px)/3)}
+@media(max-width:1000px){.rc{flex-basis:calc((100% - 16px)/2)}}
+@media(max-width:640px){.rc{flex-basis:88%}}
+.cnav{margin-left:auto;display:flex;gap:10px}
+.cnav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--steel);background:transparent;color:#fff;font-size:28px;line-height:1;padding:0 0 3px;cursor:pointer}
+.cnav button:hover{background:var(--hi);border-color:var(--hi);color:var(--deep)}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.dot{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#3a5072;cursor:pointer}
+.dot.on{background:var(--hi);width:22px;border-radius:5px}
+.accr{background:#fff;color:var(--ink);padding:34px 0 28px;text-align:center}
+.accr h3{font:800 30px/1 var(--f1);margin:0 0 14px}
+.accr img{display:block;width:100%;max-width:1000px;height:auto;margin:0 auto}
+footer{background:#050f20;color:var(--steel);font-size:15px;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:0}.why{grid-template-columns:1fr}.svc div{grid-template-columns:1fr}nav a:not(.btn){display:none}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top" aria-label="DNT Scaffolding Ltd">D<b>N</b>T<small>SCAFFOLDING</small></a>
+<nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#why">Why DNT</a><a class="btn" style="padding:8px 18px;font-size:18px;margin-left:22px" href="tel:+447913157777" target="_blank" rel="noopener">Call now</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><video class="bgvid" src="bg.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><div class="wrap">
+<div>
+<h1>Scaffolding built right <span>across London.</span></h1>
+<p>Safe, tidy access for roofs, extensions, chimneys and full building works. Tell us what you’re building and we’ll tell you what it takes.</p>
+<div class="row"><a class="btn hc" href="tel:+447913157777" target="_blank" rel="noopener">Call 07913 157777</a><a class="btn alt wa" href="https://wa.me/447913157777?text=Hi%20DNT%20Scaffolding%2C%20I%27d%20like%20a%20quote" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M16 7a9 9 0 0 0-7.7 13.6L7 25l4.5-1.2A9 9 0 1 0 16 7z" fill="none" stroke="#fff" stroke-width="2"/><path d="M12.5 11.8c.3-.6.6-.6.9-.6h.6c.2 0 .4.1.5.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.1.2-.1.3 0 .5.5 1 1.5 2 2.6 2.5.2.1.4.1.5-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.3.3.5-.1 1.1-1 1.8-2.1 1.8-3 0-6.6-3.6-6.6-6.6 0-.4.1-.8.4-1.1z" fill="#fff"/></svg>WhatsApp for a quote</a></div>
+</div>
+
+</div><div class="strip"><div class="wrap"><span>Domestic</span><span>Commercial</span><span>Roof access</span><span>Sheeted scaffolds</span><span>London</span></div></div></div>
+
+
+
+<section id="services"><div class="wrap">
+<h2 class="rv">What we scaffold</h2>
+<p class="lead rv">One team from the first tube to the last board, whatever the job.</p>
+<div class="svc rv">
+<div><h3>House and extension scaffolding</h3><p>Full-height access around terraces, semis and rear extensions, with safe walkways and ladder access.</p></div>
+<div><h3>Roof and chimney access</h3><p>Lifts, working platforms and edge protection for re-roofing, chimney work and loft conversions.</p></div>
+<div><h3>Scaffold sheeting and temporary roofs</h3><p>Sheeting that keeps rain and dust off the work and the neighbours. Weather doesn’t stop your programme.</p></div>
+<div><h3>Commercial and shopfront scaffolding</h3><p>Access for refurbishments and repairs, planned around trading hours and pedestrians.</p></div>
+</div></div></section>
+
+<section id="gallery"><div class="wrap">
+<h2>Our work</h2>
+<p class="lead">A look at our scaffolding jobs.</p>
+<div class="gal"><img src="gallery/job-1.jpg" alt="Sheeted scaffold on a terraced house" loading="lazy"><img src="gallery/job-2.jpg" alt="Scaffold tower with DNT Scaffolding signboard" loading="lazy"><img src="gallery/job-3.jpg" alt="Scaffold built over a hoarding beside a road" loading="lazy"><img src="gallery/job-4.jpg" alt="Scaffold with roof access along a house" loading="lazy"><img src="gallery/job-5.jpg" alt="Sheeted scaffold on a house with a lorry in front" loading="lazy"><img src="gallery/job-6.jpg" alt="Close-up of the DNT Scaffolding Ltd signboard" loading="lazy"></div>
+</div></section>
+
+<section id="why" class="light"><div class="wrap">
+<h2>What you can count on</h2>
+<p class="lead">Every job we take on comes with the same standards.</p>
+<div class="why">
+<div><h3>Fully trained team</h3><p>Every member of our team is fully trained.</p></div>
+<div><h3>£5 million insurance</h3><p>We carry public and employer’s liability insurance up to £5 million.</p></div>
+<div><h3>Quality materials</h3><p>Our materials meet the highest standards, and we inspect and maintain them regularly.</p></div>
+<div><h3>Health and safety compliant</h3><p>Our scaffolding systems comply with all health and safety requirements.</p></div>
+</div>
+<div class="cta"><p>Get in touch today for a free estimate. We’re available 24 hours a day, 7 days a week.</p></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2 class="rv">Need scaffolding?</h2>
+<p class="lead rv">Call or email with your address and the type of work.</p>
+<div class="rv">
+<a class="big" href="tel:+447913157777" target="_blank" rel="noopener">07913 157777</a>
+<a class="mail" href="mailto:dntscaffolding@gmail.com" target="_blank" rel="noopener">dntscaffolding@gmail.com</a>
+</div><div class="find"><h3>Where to find us</h3><p>76 Scales Road, London, N17 9EZ, United Kingdom</p><a href="https://www.google.com/maps/search/?api=1&amp;query=76+Scales+Road+London+N17+9EZ" target="_blank" rel="noopener">Get directions</a></div></div></section>
+</main>
+
+<section id="reviews" class="rev"><div class="wrap">
+<h2>What our customers say</h2>
+<div class="gbar"><svg  viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><div><strong>Google Reviews</strong><div class="gst" aria-label="5 out of 5 stars">★★★★★</div></div><div class="cnav"><button type="button" id="prev" aria-label="Previous review">‹</button><button type="button" id="next" aria-label="Next review">›</button></div></div>
+</div><div class="track" id="track" aria-live="off"></div><div class="wrap"><div class="dots" id="dots"></div></div></section>
+<section class="accr"><div class="wrap"><h3>Our accreditations</h3><img src="accreditations.jpg" alt="Scaffolding Association, SSIP, CHAS, Constructionline Gold, AMA Scaffolding and DBS Checked logos" loading="lazy"></div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> DNT Scaffolding Ltd, London</span><a href="https://dntscaffolding.co.uk">dntscaffolding.co.uk</a></div></footer>
+
+<a class="calltab" href="tel:+447913157777" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>Call 07913 157777</a>
+<script>
+(function(){
+document.getElementById('yr').textContent=new Date().getFullYear();
+var v=document.querySelector('.bgvid');
+if(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+var hd=document.querySelector('header'),hr=document.querySelector('.hero');
+function sc(){if(hd&&hr)hd.classList.toggle('solid',window.scrollY>hr.offsetHeight-80)}
+window.addEventListener('scroll',sc,{passive:true});sc();
+var RV={"res": [["Sarah M.", "Bromley", "DNT Scaffolding provided an excellent service for our roof replacement project. The team arrived on time, erected the scaffold safely, and maintained clear communication throughout. Highly professional and reasonably priced."], ["James P.", "Croydon", "I needed scaffolding for a loft conversion, and DNT made the whole process stress-free. The installation was quick, secure, and the team were polite and respectful of our property."], ["Muhammad R.", "Ilford", "Very impressed with DNT Scaffolding. They fitted scaffolding around our semi-detached house with minimal disruption. Excellent workmanship and competitive rates."], ["Rebecca T.", "Greenwich", "Reliable, punctual, and professional from start to finish. The scaffold was erected exactly when promised and removed promptly once the work was completed."], ["David H.", "Romford", "Used DNT Scaffolding for exterior painting works. Outstanding service and great attention to safety. Would definitely recommend them to family and friends."], ["Emma W.", "Orpington", "Fantastic company to deal with. The quotation was clear, the price was fair, and the scaffold was sturdy and well erected. Couldn’t ask for more."], ["Thomas L.", "Enfield", "Great communication and excellent customer service. The team made sure all access points remained practical while keeping everything safe and compliant."]], "com": [["Mark S.", "Property Development Manager", "DNT Scaffolding supported our commercial refurbishment project and delivered exceptional service. Their team worked efficiently around tight deadlines and maintained high safety standards throughout."], ["Karen B.", "Facilities Manager", "We regularly require scaffolding for maintenance projects, and DNT has become our preferred contractor. Professional, dependable, and always responsive."], ["Michael J.", "Main Contractor", "Excellent scaffolding contractor. Their team coordinated effectively with other trades on site and ensured all scaffold structures complied with regulations and site requirements."], ["Andrew C.", "Building Services Company", "DNT Scaffolding provided access solutions for a multi-storey office building. Installation was completed ahead of schedule with no safety concerns. Highly recommended."], ["Lisa P.", "School Estate Manager", "We hired DNT for roof maintenance works at our school. The scaffold was installed safely during term time with minimal disruption to staff and pupils."], ["Richard K.", "Commercial Property Owner", "Professional service from survey to dismantling. The team demonstrated excellent knowledge and provided practical solutions for a challenging city-centre location."], ["Daniel F.", "Construction Project Manager", "DNT Scaffolding consistently delivers quality work. Their attention to detail, safety compliance, and reliable scheduling make them a valued partner on our construction projects."], ["Steve W.", "Roofing Contractor", "We’ve worked alongside many scaffolding companies, and DNT stands out for reliability and quality. The scaffold was erected exactly as specified and adapted quickly when project requirements changed."]]};
+var tr=document.getElementById('track'),hold=false,last=0;
+var L=[],a=RV.res,b=RV.com,n=Math.max(a.length,b.length),G='<svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>',cl=['#4285F4','#EA4335','#F29900','#34A853','#8E44AD','#E67E22'];
+for(var i=0;i<n;i++){if(a[i])L.push(a[i]);if(b[i])L.push(b[i])}
+if(tr){
+tr.innerHTML=L.map(function(r,i){return '<div class="rc"><div class="rh"><span class="av" style="background:'+cl[i%6]+'">'+r[0].charAt(0)+'</span><div><div class="nm">'+r[0]+'</div><div class="pl">'+r[1]+'</div></div>'+G+'</div><div class="st" aria-label="5 out of 5 stars">\u2605\u2605\u2605\u2605\u2605</div><p>\u201c'+r[2]+'\u201d</p></div>'}).join('');
+var dt=document.getElementById('dots');
+dt.innerHTML=L.map(function(_,i){return '<button type="button" class="dot" aria-label="Review '+(i+1)+'"></button>'}).join('');
+var ds=dt.children;
+function sw(){return tr.children[0].offsetWidth+16}
+function cur(){return Math.round(tr.scrollLeft/sw())}
+function mx(){return Math.round((tr.scrollWidth-tr.clientWidth)/sw())}
+function go(i){last=Date.now();tr.scrollTo({left:Math.max(0,Math.min(i,mx()))*sw(),behavior:'smooth'})}
+function nxt(){var c=cur();go(c>=mx()?0:c+1)}
+function upd(){var c=Math.min(cur(),L.length-1);for(var i=0;i<ds.length;i++)ds[i].className=i===c?'dot on':'dot'}
+tr.addEventListener('scroll',upd,{passive:true});upd();
+document.getElementById('next').addEventListener('click',function(){nxt()});
+document.getElementById('prev').addEventListener('click',function(){var c=cur();go(c<=0?mx():c-1)});
+for(var j=0;j<ds.length;j++)(function(j){ds[j].addEventListener('click',function(){go(j)})})(j);
+['mouseenter','touchstart','focusin'].forEach(function(e){tr.addEventListener(e,function(){hold=true},{passive:true})});
+['mouseleave','touchend','focusout'].forEach(function(e){tr.addEventListener(e,function(){hold=false;last=Date.now()},{passive:true})});
+window.addEventListener('resize',function(){go(cur())});
+setInterval(function(){if(!hold&&Date.now()-last>4000)nxt()},5000);
+}
+})();
+</script>
+</body>
+</html>
